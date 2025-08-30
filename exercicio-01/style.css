@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: url('./img/pngtree-black-freehand-simple-branches-png-image_4561402-removebg-preview.png');
+    background-repeat:no-repeat;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 15px;
+    font-style: italic;
+}
+
+form {
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgb(245, 242, 242);
+    padding: 10px;
+    border-radius: 5px;
+    gap: 10px;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: normal;
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.212);
+    border: 1px solid black;
+}
+
+form label {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-weight: bold;
+}
+
+
+form input {
+    padding: 10px;
+    border-radius: 5px;
+    min-width: 400px;
+}
+
+input, button {
+    border: 1px solid black;
+}
+
+form #on {
+    align-self: self-start;
+    resize: none;
+    padding: 10px;
+    min-width: 400px;
+}
+
+form button {
+    padding: 10px 40px;
+    font-size: .9rem;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.137);
+    transition: .1;
+
+    &:hover {
+        color: rgba(0, 0, 0, 0.226);
+    }
+}
